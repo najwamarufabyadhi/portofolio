@@ -6,7 +6,7 @@
     "category": "Full Stack",
     "badge": "Next.js 14 & Supabase",
     "description": "Enterprise multi-branch Warehouse Management System (WMS) featuring 2D spatial bin mapping (Aisle, Rack, Tier), multi-tier packaging hierarchy (Multi-UoM), FEFO (First Expired, First Out) expiry radar, hardware barcode scan-to-pack verification with Web Audio feedback, inter-warehouse transfers, two-person stock opname approval, immutable audit ledger with COGS valuation, velocity analytics, Auto Re-Order Point (ROP) calculator, and Excel CSV export.",
-    "thumbnail": "/assets/images/projects/project-nexstock-wms.svg",
+    "thumbnail": "/assets/images/projects/project-nexstock-wms.jpg",
     "technologies": [
       "Next.js 14",
       "React",
@@ -35,7 +35,7 @@
     "category": "Full Stack",
     "badge": "Next.js 16 & Supabase",
     "description": "Modern multi-vendor vehicle rental marketplace platform for cars and motorcycles. Equipped with real-time fleet availability calendar, renter KYC identity verification (ID card & driver's license), digital unit handover checklist & security deposit refund workflow, direct WhatsApp routing, multi-photo vendor fleet management, and printable monthly financial PDF reports.",
-    "thumbnail": "/assets/images/projects/project-rentalhub.svg",
+    "thumbnail": "/assets/images/projects/project-rentalhub.jpg",
     "technologies": [
       "Next.js 16",
       "React 19",
@@ -62,7 +62,7 @@
     "category": "Full Stack",
     "badge": "Next.js 15 & Supabase",
     "description": "Mobile-first multi-account cashflow tracker and financial analytics platform. Features a floating pill dock with center FAB, immutable ledger architecture with soft delete & restore, multi-tenant Supabase Row-Level Security (RLS), high-performance PostgreSQL SQL views, Recharts visualizations, and audit-ready Excel (.xlsx) and CSV exports.",
-    "thumbnail": "/assets/images/projects/project-fintrack-pro.svg",
+    "thumbnail": "/assets/images/projects/project-fintrack-pro.jpg",
     "technologies": [
       "Next.js 15",
       "React 19",
