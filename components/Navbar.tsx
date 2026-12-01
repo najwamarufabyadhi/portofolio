@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import Image from "next/image";
+import { Github, FileText } from "lucide-react";
 import { smoothScrollTo } from "./SmoothScroll";
 import profileData from "@/data/profile.json";
 
@@ -14,99 +14,85 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY > 300);
+      setScrolled(window.scrollY > 20);
     };
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   const scrollTo = (id: string) => {
-    smoothScrollTo(`#${id}`, -20);
+    smoothScrollTo(`#${id}`, -24);
   };
+
+  const navItems = [
+    { id: "start", label: "Home" },
+    { id: "project", label: "Projects" },
+    { id: "profil", label: "About" },
+    { id: "contact", label: "Contact" },
+  ];
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 py-3 sm:py-4 px-3 sm:px-6 md:px-8 lg:px-12 flex items-center justify-between pointer-events-none ${
-        scrolled ? "opacity-100" : "opacity-90"
+      className={`sticky top-0 z-40 w-full transition-all duration-200 border-b border-[#E5E4DF] ${
+        scrolled
+          ? "bg-[#FAF9F6]/90 backdrop-blur-md shadow-[0_1px_12px_rgba(20,20,19,0.04)]"
+          : "bg-[#FAF9F6]"
       }`}
     >
-      {/* Top Left Monogram Logo */}
-      <div className="pointer-events-auto flex items-center gap-3">
+      <div className="max-w-5xl mx-auto px-5 sm:px-8 h-14 flex items-center justify-between gap-4">
+        {/* Left: Developer Name */}
         <button
           onClick={() => scrollTo("start")}
-          className="group flex items-center gap-2 p-1 focus:outline-none"
-          title="Back to Start Screen"
+          className="text-xs sm:text-sm font-bold tracking-wider uppercase text-[#141413] hover:opacity-75 transition-opacity truncate focus:outline-none"
+          title="Back to top"
         >
-          <div className="w-8 h-8 rounded-sm bg-obsidian-border/40 p-1 border border-obsidian-border group-hover:border-ice/60 transition-colors">
-            <Image
-              src="/assets/images/monogram.svg"
-              alt="Najwa Maruf Monogram"
-              width={28}
-              height={28}
-              className="w-full h-full object-contain"
-            />
-          </div>
-          <span className="font-arcade text-xs text-text-muted group-hover:text-text-main tracking-wider hidden sm:inline-block uppercase">
-            {profileData.shortName || "NM"}.DEV
-          </span>
+          {profileData.shortName || "NAJWA"} // {profileData.name.split(" ").slice(0, 2).join(" ")}
         </button>
-      </div>
 
-      {/* Floating Capsule Menu Centered */}
-      <nav className="pointer-events-auto">
-        <div className="capsule-nav rounded-full p-1 sm:p-1.5 flex items-center gap-1 sm:gap-2 shadow-2xl">
-          <button
-            onClick={() => scrollTo("profil")}
-            className={`px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-arcade font-bold tracking-wider transition-all duration-300 ${
-              activeSection === "profil"
-                ? "bg-text-main text-obsidian shadow-arcade-glow"
-                : "text-text-muted hover:text-text-main hover:bg-obsidian-surface"
-            }`}
-          >
-            PROFIL
-          </button>
-          <button
-            onClick={() => scrollTo("project")}
-            className={`px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-arcade font-bold tracking-wider transition-all duration-300 ${
-              activeSection === "project"
-                ? "bg-text-main text-obsidian shadow-arcade-glow"
-                : "text-text-muted hover:text-text-main hover:bg-obsidian-surface"
-            }`}
-          >
-            PROJECT
-          </button>
-          <button
-            onClick={() => scrollTo("contact")}
-            className={`px-3 sm:px-4 py-1 sm:py-1.5 rounded-full text-[10px] sm:text-xs font-arcade font-bold tracking-wider transition-all duration-300 ${
-              activeSection === "contact"
-                ? "bg-text-main text-obsidian shadow-arcade-glow"
-                : "text-text-muted hover:text-text-main hover:bg-obsidian-surface"
-            }`}
-          >
-            <span className="hidden sm:inline">CONTACT PERSON</span>
-            <span className="sm:hidden">CONTACT</span>
-          </button>
-        </div>
-      </nav>
+        {/* Center: Clean Text Navigation */}
+        <nav className="flex items-center gap-4 sm:gap-7">
+          {navItems.map((item) => {
+            const isActive = activeSection === item.id;
+            return (
+              <button
+                key={item.id}
+                onClick={() => scrollTo(item.id)}
+                className={`text-xs sm:text-sm transition-colors ${
+                  isActive
+                    ? "font-semibold text-[#141413]"
+                    : "font-medium text-[#5C5C58] hover:text-[#141413]"
+                }`}
+              >
+                {item.label}
+              </button>
+            );
+          })}
+        </nav>
 
-      {/* Top Right Quick Actions (Resume & Live status indicator) */}
-      <div className="pointer-events-auto hidden lg:flex items-center gap-2.5 xl:gap-3">
-        <a
-          href={profileData.resumeUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-crimson-dark/80 hover:bg-crimson border border-crimson-light/50 text-[11px] font-mono text-white transition-all shadow-sm"
-          title="Open Curriculum Vitae (PDF)"
-        >
-          <span>RESUME.PDF ↗</span>
-        </a>
+        {/* Right: GitHub & Resume Quick Links */}
+        <div className="hidden sm:flex items-center gap-4">
+          <a
+            href={profileData.resumeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-1.5 text-xs font-medium text-[#5C5C58] hover:text-[#141413] transition-colors"
+            title="Open Curriculum Vitae (PDF)"
+          >
+            <FileText className="w-3.5 h-3.5" />
+            <span>Resume</span>
+          </a>
 
-        <div className="flex items-center gap-2 px-3 py-1 rounded-full bg-obsidian-deep/80 border border-obsidian-border text-[11px] font-mono text-text-muted">
-          <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-          <span>VERCEL ONLINE</span>
+          <a
+            href={profileData.socials.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-1.5 text-xs sm:text-sm font-medium text-[#141413] hover:opacity-75 transition-opacity"
+          >
+            <Github className="w-4 h-4" />
+            <span>GitHub</span>
+          </a>
         </div>
       </div>
     </header>
   );
 };
-

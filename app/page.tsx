@@ -15,9 +15,8 @@ export default function Home() {
   const [isOptionsOpen, setIsOptionsOpen] = useState<boolean>(false);
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
 
-  // Monitor scroll position with high-performance IntersectionObserver (zero layout thrashing on mobile)
   useEffect(() => {
-    const sections = ["start", "profil", "project", "contact"];
+    const sections = ["start", "project", "profil", "contact"];
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -40,10 +39,8 @@ export default function Home() {
     return () => observer.disconnect();
   }, []);
 
-  // Keyboard navigation shortcuts
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      // Don't trigger shortcuts if user is typing in an input
       if (
         document.activeElement?.tagName === "INPUT" ||
         document.activeElement?.tagName === "TEXTAREA"
@@ -55,11 +52,11 @@ export default function Home() {
       if (key === "1" || key === "s") {
         smoothScrollTo("#start", 0);
       } else if (key === "2" || key === "p") {
-        smoothScrollTo("#profil", -20);
+        smoothScrollTo("#profil", -24);
       } else if (key === "3" || key === "r") {
-        smoothScrollTo("#project", -20);
+        smoothScrollTo("#project", -24);
       } else if (key === "4" || key === "c") {
-        smoothScrollTo("#contact", -20);
+        smoothScrollTo("#contact", -24);
       } else if (key === "o" || key === "?") {
         setIsOptionsOpen((prev) => !prev);
       }
@@ -70,31 +67,33 @@ export default function Home() {
   }, []);
 
   const handleStartClick = () => {
-    smoothScrollTo("#profil", -20);
+    smoothScrollTo("#project", -24);
   };
 
   return (
-    <main className="relative min-h-screen bg-obsidian text-text-main">
-      {/* Silky Inertia Smooth Scroll Provider */}
+    <div className="min-h-screen bg-[#F5F4F0] text-[#141413] sm:py-8 sm:px-4 md:px-6">
       <SmoothScroll />
 
-      {/* Floating Capsule Navbar (Screens 2 - 4) */}
-      <Navbar activeSection={activeSection} />
+      {/* Centered Minimalist Paper Sheet Container */}
+      <main className="max-w-5xl mx-auto bg-[#FAF9F6] sm:rounded-2xl sm:border sm:border-[#E5E4DF] sm:shadow-[0_20px_60px_-15px_rgba(20,20,19,0.08)] overflow-x-clip">
+        {/* Clean Minimalist Header */}
+        <Navbar activeSection={activeSection} />
 
-      {/* Screen 1: The Start Screen (Arcade Game Menu) */}
-      <StartScreen
-        onStartClick={handleStartClick}
-        onOptionsClick={() => setIsOptionsOpen(true)}
-      />
+        {/* Hero & Tech Stack Strip */}
+        <StartScreen
+          onStartClick={handleStartClick}
+          onOptionsClick={() => setIsOptionsOpen(true)}
+        />
 
-      {/* Screen 2: Profile & Competency Matrix */}
-      <ProfileSection />
+        {/* Featured Projects (3-Column Grid) */}
+        <ProjectShowcase onSelectProject={(p) => setSelectedProject(p)} />
 
-      {/* Screen 3: Recap Project Showcase (Asymmetric Bento Grid) */}
-      <ProjectShowcase onSelectProject={(p) => setSelectedProject(p)} />
+        {/* 3-Column Bottom Section: About | Experience | Contact */}
+        <ProfileSection />
 
-      {/* Screen 4: Contact & Outro Showcase */}
-      <ContactOutro />
+        {/* Clean Minimalist Footer */}
+        <ContactOutro />
+      </main>
 
       {/* Modals */}
       <OptionsModal
@@ -106,7 +105,6 @@ export default function Home() {
         project={selectedProject}
         onClose={() => setSelectedProject(null)}
       />
-    </main>
+    </div>
   );
 }
-

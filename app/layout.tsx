@@ -75,9 +75,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark scroll-smooth">
+    <html lang="en" className="scroll-smooth">
       <body
-        className={`${inter.variable} ${syne.variable} ${orbitron.variable} ${jetbrainsMono.variable} font-sans bg-obsidian text-text-main antialiased selection:bg-crimson selection:text-white min-h-screen relative overflow-x-hidden`}
+        className={`${inter.variable} ${syne.variable} ${orbitron.variable} ${jetbrainsMono.variable} font-sans bg-[#F5F4F0] text-[#141413] antialiased selection:bg-[#141413] selection:text-white min-h-screen relative overflow-x-hidden`}
       >
         {children}
       </body>

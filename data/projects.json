@@ -5,7 +5,7 @@
     "slug": "nexstock-wms-inventory-control",
     "category": "Full Stack",
     "badge": "Next.js 14 & Supabase",
-    "description": "Sistem Manajemen Gudang (WMS) multi-cabang skala enterprise dengan kendali spasial rak 2D (Aisle, Rack, Tier), hirarki kemasan bertingkat (Multi-UoM), radar kedaluwarsa berbasis FEFO (First Expired, First Out), scan-to-pack verifikasi audio hardware barcode wedge, transfer antar-gudang, stock opname dua tingkat (two-person approval), buku besar mutasi permanen (immutable audit ledger) dengan valuasi HPP, analitik perputaran barang (velocity), kalkulator Auto Re-Order Point (ROP), dan ekspor Excel CSV.",
+    "description": "Enterprise multi-branch Warehouse Management System (WMS) featuring 2D spatial bin mapping (Aisle, Rack, Tier), multi-tier packaging hierarchy (Multi-UoM), FEFO (First Expired, First Out) expiry radar, hardware barcode scan-to-pack verification with Web Audio feedback, inter-warehouse transfers, two-person stock opname approval, immutable audit ledger with COGS valuation, velocity analytics, Auto Re-Order Point (ROP) calculator, and Excel CSV export.",
     "thumbnail": "/assets/images/projects/project-nexstock-wms.svg",
     "technologies": [
       "Next.js 14",
@@ -23,9 +23,9 @@
     "repoUrl": "https://github.com/najwamarufabyadhi/nextstock-wms",
     "featured": true,
     "highlights": [
-      "Arsitektur Multi-Warehouse & Spatial Bin Map: pelacakan stok real-time di 3 cabang (Jakarta, Surabaya, Medan) dengan pemetaan rak 2D (Lorong, Rak, Tingkat) dan peringatan kapasitas dinamis",
-      "Operasional Pergudangan Industri: integrasi barcode hardware scanner wedge, verifikasi scan-to-pack berumpan balik audio Web Audio API, penerimaan Inbound PO, dan alokasi FEFO barang kedaluwarsa",
-      "Audit Finansial & Analitik Bisnis: buku besar mutasi immutable dengan valuasi aset fisik HPP, simulasi lead time supplier, deteksi dead stock, kalkulator otomatis Re-Order Point (ROP), dan ekspor data ke Excel CSV"
+      "Multi-Warehouse Architecture & Spatial Bin Map: real-time stock tracking across 3 branches (Jakarta, Surabaya, Medan) with 2D rack mapping and dynamic capacity alerts",
+      "Industrial Warehouse Operations: hardware barcode scanner wedge integration, Web Audio API scan-to-pack verification, Inbound PO receiving, and FEFO expiry allocation",
+      "Financial Audit & Business Analytics: immutable mutation ledger with COGS asset valuation, supplier lead-time simulation, dead stock detection, automated ROP calculator, and CSV export"
     ]
   },
   {
@@ -34,7 +34,7 @@
     "slug": "rentalhub-vehicle-rental-system",
     "category": "Full Stack",
     "badge": "Next.js 16 & Supabase",
-    "description": "Platform marketplace persewaan armada kendaraan (mobil & motor) multi-vendor modern. Dilengkapi kalender ketersediaan armada real-time, verifikasi KYC identitas penyewa (KTP & SIM), protokol serah-terima unit (handover checklist) & refund jaminan deposit, direct WhatsApp chat, manajemen armada multi-foto vendor, dan rekapitulasi laporan finansial bulanan siap cetak PDF resmi.",
+    "description": "Modern multi-vendor vehicle rental marketplace platform for cars and motorcycles. Equipped with real-time fleet availability calendar, renter KYC identity verification (ID card & driver's license), digital unit handover checklist & security deposit refund workflow, direct WhatsApp routing, multi-photo vendor fleet management, and printable monthly financial PDF reports.",
     "thumbnail": "/assets/images/projects/project-rentalhub.svg",
     "technologies": [
       "Next.js 16",
@@ -50,9 +50,9 @@
     "repoUrl": "https://github.com/najwamarufabyadhi/rental-kendaraan",
     "featured": true,
     "highlights": [
-      "Arsitektur Multi-Vendor lengkap: portal Customer, Dashboard Vendor armada, integrasi Supabase Storage & Database",
-      "Sistem operasional rental menyeluruh: kalender ketersediaan armada interaktif, verifikasi KYC (KTP/SIM), digital handover checklist serah-terima unit, serta pengembalian deposit",
-      "Fitur vendor pro: manajemen multi-foto armada, order routing direct WhatsApp, dan rekapitulasi performa finansial bulanan dengan modul cetak laporan PDF"
+      "Full Multi-Vendor Architecture: Customer portal, Vendor fleet dashboard, and Supabase Storage & Database integration",
+      "End-to-End Rental Operations: interactive fleet availability calendar, KYC verification, digital handover checklist, and deposit refund tracking",
+      "Pro Vendor Tools: multi-photo fleet management, direct WhatsApp order routing, and monthly financial performance recaps with PDF report generation"
     ]
   },
   {
@@ -61,7 +61,7 @@
     "slug": "fintrack-pro-finance-engine",
     "category": "Full Stack",
     "badge": "Next.js 15 & Supabase",
-    "description": "Platform analitik finansial dan pelacak arus kas multi-rekening modern berbasis mobile-first. Dilengkapi floating pill dock dengan center FAB, arsitektur immutable ledger dengan soft delete & restore, proteksi multi-tenant Supabase Row-Level Security (RLS), agregasi SQL views berkinerja tinggi, visualisasi Recharts, serta ekspor mutasi ke Excel (.xlsx) dan CSV.",
+    "description": "Mobile-first multi-account cashflow tracker and financial analytics platform. Features a floating pill dock with center FAB, immutable ledger architecture with soft delete & restore, multi-tenant Supabase Row-Level Security (RLS), high-performance PostgreSQL SQL views, Recharts visualizations, and audit-ready Excel (.xlsx) and CSV exports.",
     "thumbnail": "/assets/images/projects/project-fintrack-pro.svg",
     "technologies": [
       "Next.js 15",
@@ -78,9 +78,9 @@
     "repoUrl": "https://github.com/najwamarufabyadhi/Fintrack-pro",
     "featured": true,
     "highlights": [
-      "Dibangun di atas Next.js 15 App Router dan React 19 dengan Server Actions serta optimasi rendering instan",
-      "Keamanan multi-tenant ketat memanfaatkan Supabase Row-Level Security (RLS) dan agregasi performa tinggi via PostgreSQL SQL Views",
-      "Pola immutable ledger dengan mekanisme soft delete & restore, klasifikasi transfer saldo antar-rekening, dan ekspor data siap audit (Excel/CSV)"
+      "Built on Next.js 15 App Router and React 19 with Server Actions for instant rendering performance",
+      "Strict multi-tenant security leveraging Supabase Row-Level Security (RLS) and high-performance PostgreSQL SQL Views",
+      "Immutable ledger pattern with soft delete & restore, inter-account balance transfer classification, and audit-ready Excel/CSV exports"
     ]
   },
   {
@@ -89,7 +89,7 @@
     "slug": "km-hss-malang-organization-portal",
     "category": "Full Stack",
     "badge": "Next.js 16 & Supabase",
-    "description": "Platform portal web resmi organisasi mahasiswa Kerukunan Mahasiswa Hulu Sungai Selatan (KM-HSS) wilayah Malang. Mengintegrasikan portal warta berita berbasis hero carousel dan filter kategori kegiatan, direktori hierarki kepengurusan lintas periode aktif/arsip, direktori profil pengurus inti, serta dashboard panel admin terproteksi Supabase Auth Magic Link (OTP) dan Row-Level Security (RLS) whitelist untuk manajemen konten berita, divisi, dan anggota tanpa menyentuh kode.",
+    "description": "Official web portal for the Kerukunan Mahasiswa Hulu Sungai Selatan (KM-HSS) student organization in Malang. Integrates a news & activity portal with a curated hero carousel and category filters, multi-period organizational structure directory, executive member profiles, and an admin control panel secured by Supabase Auth Magic Link (OTP) and Row-Level Security (RLS) whitelisting.",
     "thumbnail": "/assets/images/projects/project-km-hss.svg",
     "technologies": [
       "Next.js 16",
@@ -107,9 +107,9 @@
     "repoUrl": "https://github.com/najwamarufabyadhi/km-hss-malang",
     "featured": true,
     "highlights": [
-      "Arsitektur Portal Informasi & News Engine: sistem publikasi warta berita responsif dengan hero carousel terkurasi, klasifikasi kategori dinamis, dan optimasi SEO metadata Open Graph",
-      "Hierarki Multi-Periode & Direktori Pengurus: penataan kepengurusan fleksibel berbasis periode aktif versus arsip historis, pemetaan struktur divisi bertingkat, serta direktori anggota",
-      "Keamanan Tiga Lapis & Otomasi Operasional: autentikasi passwordless Magic Link Supabase Auth, proteksi akses data berbasis email whitelist RLS, dan keep-alive cron job otomatis via Vercel"
+      "Information Portal & News Engine: responsive publication system with curated hero carousel, dynamic category filtering, and Open Graph SEO metadata",
+      "Multi-Period Hierarchy & Member Directory: flexible management of active versus archived leadership periods, division hierarchies, and member profiles",
+      "Three-Layer Security & Automation: passwordless Supabase Auth Magic Link, email-whitelisted RLS data protection, and automated Vercel keep-alive cron jobs"
     ]
   },
   {
@@ -118,7 +118,7 @@
     "slug": "autism-classification-deep-learning",
     "category": "AI & Data",
     "badge": "Deep Learning / CNN",
-    "description": "Pengembangan model deep learning berbasis arsitektur EfficientNet-B3 untuk mengklasifikasi citra ke dalam kategori Autism dan Non-Autism. Menerapkan image preprocessing, exploratory data analysis (EDA), dan transfer learning dengan akurasi evaluasi 92%.",
+    "description": "Deep learning image classification model built on EfficientNet-B3 architecture to classify Autism and Non-Autism facial images. Implements structured image preprocessing, exploratory data analysis (EDA), and transfer learning achieving 92% evaluation accuracy.",
     "thumbnail": "/assets/images/projects/project-autism-classification.svg",
     "technologies": [
       "Python",
@@ -132,9 +132,9 @@
     "repoUrl": "https://github.com/muhammadnajwa007",
     "featured": true,
     "highlights": [
-      "Mengembangkan model klasifikasi citra berbasis EfficientNet-B3 dengan akurasi 92% pada evaluasi model",
-      "Melakukan image preprocessing dan exploratory data analysis (EDA) untuk menganalisis karakteristik dataset",
-      "Menerapkan transfer learning untuk ekstraksi fitur citra yang kokoh dan klasifikasi tergeneralisasi"
+      "Developed an EfficientNet-B3 based image classification model achieving 92% accuracy on evaluation data",
+      "Performed image preprocessing and exploratory data analysis (EDA) to inspect dataset distribution and quality",
+      "Applied transfer learning for robust visual feature extraction and generalized classification"
     ]
   },
   {
@@ -143,7 +143,7 @@
     "slug": "cyberbullying-sentiment-analysis",
     "category": "AI & Data",
     "badge": "NLP / LSTM",
-    "description": "Sistem deteksi dan klasifikasi ujaran kebencian serta teks cyberbullying menggunakan model deep learning Long Short-Term Memory (LSTM) dengan pipeline Natural Language Processing (NLP) lengkap dan akurasi evaluasi 93%.",
+    "description": "Hate speech and cyberbullying text detection system powered by a Long Short-Term Memory (LSTM) deep learning model with an end-to-end Natural Language Processing (NLP) pipeline achieving 93% evaluation accuracy.",
     "thumbnail": "/assets/images/projects/project-cyberbullying-lstm.svg",
     "technologies": [
       "Python",
@@ -157,9 +157,9 @@
     "repoUrl": "https://github.com/muhammadnajwa007",
     "featured": true,
     "highlights": [
-      "Melatih arsitektur neural network Long Short-Term Memory (LSTM) dengan pencapaian akurasi 93%",
-      "Membangun pipeline text preprocessing, data cleaning, dan tokenisasi untuk mempersiapkan data teks model",
-      "Menerapkan teknik Natural Language Processing (NLP) modern untuk klasifikasi teks berakurasi tinggi"
+      "Trained a Long Short-Term Memory (LSTM) neural network architecture reaching 93% classification accuracy",
+      "Built an end-to-end text preprocessing, data cleaning, and tokenization pipeline for sequence modeling",
+      "Applied modern Natural Language Processing (NLP) techniques for high-accuracy text classification"
     ]
   },
   {
@@ -168,7 +168,7 @@
     "slug": "web-attendance-system",
     "category": "Full Stack",
     "badge": "Personal Project",
-    "description": "Sistem manajemen absensi karyawan berbasis web dengan sistem keamanan otentikasi ketat, role-based access control (admin & karyawan), pencatatan kehadiran presisi dengan timestamp, dan skema database relasional MySQL.",
+    "description": "Web-based employee attendance management system with strict authentication security, role-based access control (admin & employee), precision timestamped check-in/check-out logging, and a normalized MySQL relational database schema.",
     "thumbnail": "/assets/images/projects/project-web-attendance.svg",
     "technologies": [
       "Next.js",
@@ -182,9 +182,9 @@
     "repoUrl": "https://github.com/muhammadnajwa007",
     "featured": true,
     "highlights": [
-      "Membangun sistem absensi web aman dengan otentikasi dan kontrol akses berbasis peran (admin & employee)",
-      "Mengembangkan fitur pelacakan kehadiran real-time check-in/check-out dengan perekaman timestamp akurat",
-      "Merancang skema database relasional ternormalisasi menggunakan MySQL dan manajemen hak akses pengguna"
+      "Built a secure web attendance system with authentication and role-based access control (admin & employee)",
+      "Developed real-time check-in/check-out tracking with accurate timestamp recording",
+      "Designed a normalized MySQL relational database schema with structured user permission management"
     ]
   },
   {
@@ -193,7 +193,7 @@
     "slug": "ecommerce-review-sentiment-svm",
     "category": "AI & Data",
     "badge": "Machine Learning",
-    "description": "Model machine learning untuk mengklasifikasi sentimen ulasan pelanggan e-commerce menggunakan Support Vector Machine (SVM) dan pembobotan fitur TF-IDF untuk menghasilkan wawasan kepuasan produk berakurasi 86%.",
+    "description": "Machine learning model to classify e-commerce customer review sentiments using Support Vector Machine (SVM) and TF-IDF feature weighting, delivering actionable product satisfaction insights with 86% accuracy.",
     "thumbnail": "/assets/images/projects/project-ecommerce-sentiment.svg",
     "technologies": [
       "Python",
@@ -207,9 +207,9 @@
     "repoUrl": "https://github.com/muhammadnajwa007",
     "featured": true,
     "highlights": [
-      "Menerapkan TF-IDF (Term Frequency-Inverse Document Frequency) untuk ekstraksi fitur numerik dari teks ulasan",
-      "Melatih classifier Support Vector Machine (SVM) dengan pencapaian akurasi 86% pada evaluasi data uji",
-      "Menganalisis pola umpan balik pelanggan untuk memahami preferensi serta opini konsumen terhadap produk"
+      "Implemented TF-IDF (Term Frequency-Inverse Document Frequency) for numerical feature extraction from customer reviews",
+      "Trained a Support Vector Machine (SVM) classifier achieving 86% accuracy on test evaluation",
+      "Analyzed customer feedback patterns to uncover consumer preferences and product sentiment trends"
     ]
   },
   {
@@ -218,7 +218,7 @@
     "slug": "customer-analytics-ml",
     "category": "AI & Data",
     "badge": "Data Science",
-    "description": "Analisis prediktif dan segmentasi perilaku pelanggan terhadap 100.000+ data transaksi. Mengintegrasikan pembersihan data otomatis, analisis RFM, model klasifikasi CNN, dan dashboard KPI interaktif.",
+    "description": "Predictive analytics and customer behavior segmentation across 100,000+ transaction records. Integrates automated data cleaning, RFM analysis, CNN classification models, and an interactive KPI dashboard.",
     "thumbnail": "/assets/images/projects/project-data-analytics.svg",
     "technologies": [
       "Python",
