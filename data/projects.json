@@ -90,7 +90,7 @@
     "category": "Full Stack",
     "badge": "Next.js 16 & Supabase",
     "description": "Official web portal for the Kerukunan Mahasiswa Hulu Sungai Selatan (KM-HSS) student organization in Malang. Integrates a news & activity portal with a curated hero carousel and category filters, multi-period organizational structure directory, executive member profiles, and an admin control panel secured by Supabase Auth Magic Link (OTP) and Row-Level Security (RLS) whitelisting.",
-    "thumbnail": "/assets/images/projects/project-km-hss.svg",
+    "thumbnail": "/assets/images/projects/project-km-hss.jpg",
     "technologies": [
       "Next.js 16",
       "React 19",
