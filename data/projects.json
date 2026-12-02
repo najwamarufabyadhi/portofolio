@@ -113,6 +113,34 @@
     ]
   },
   {
+    "id": "project-kulaan",
+    "title": "Kulaan — Coffee Shop Attendance & Shift Management System",
+    "slug": "kulaan-coffee-shop-attendance",
+    "category": "Full Stack",
+    "badge": "Next.js 16 & Prisma",
+    "description": "Full-stack web application for managing coffee shop employee attendance, shift scheduling, and operational recaps. Enables staff to clock in/out in under 30 seconds with self-registration approval, emergency standby shift call-ins, real-time owner dashboards, attendance correction audits, and monthly CSV/Excel payroll recap exports.",
+    "thumbnail": "/assets/images/projects/project-kulaan.png",
+    "technologies": [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "Prisma",
+      "PostgreSQL",
+      "Better Auth",
+      "Docker",
+      "Zod"
+    ],
+    "liveUrl": "https://github.com/najwamarufabyadhi/Kulaan",
+    "repoUrl": "https://github.com/najwamarufabyadhi/Kulaan",
+    "featured": true,
+    "highlights": [
+      "Fast Clock-In & Shift Governance: sub-30-second mobile check-in/out, weekly/monthly shift scheduling, and emergency standby (Middle) shift replacement workflow",
+      "Role-Based Auth & Approval Workflow: powered by Better Auth with httpOnly session cookies, employee self-registration pending admin approval, and attendance correction logs",
+      "Containerized Production Stack: built with Prisma ORM (PostgreSQL/SQLite), Zod validation, Docker Compose, and Nginx reverse proxy for VPS deployment"
+    ]
+  },
+  {
     "id": "project-01",
     "title": "Autism and Non-Autism Classification",
     "slug": "autism-classification-deep-learning",
