@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgMed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#041218" />
+      <stop offset="50%" stop-color="#08202B" />
+      <stop offset="100%" stop-color="#030B10" />
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </linearGradient>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#0369A1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="800" height="450" fill="url(#bgMed)" />
+  <circle cx="680" cy="90" r="170" fill="#0D9488" opacity="0.14" />
+  <circle cx="120" cy="360" r="160" fill="#0284C7" opacity="0.12" />
+
+  <!-- App Window Shell -->
+  <g transform="translate(60, 35)">
+    <rect width="680" height="380" rx="16" fill="#07161F" stroke="#133847" stroke-width="1.5" />
+
+    <!-- Window Topbar -->
+    <line x1="0" y1="40" x2="680" y2="40" stroke="#133847" stroke-width="1" />
+    <circle cx="24" cy="20" r="5" fill="#EF4444" />
+    <circle cx="40" cy="20" r="5" fill="#F59E0B" />
+    <circle cx="56" cy="20" r="5" fill="#10B981" />
+    <rect x="200" y="10" width="280" height="20" rx="6" fill="#030D14" stroke="#133847" />
+    <text x="340" y="24" fill="#2DD4BF" font-family="monospace" font-size="11" text-anchor="middle">medical-emr-clinic.vercel.app</text>
+
+    <!-- Top Navigation / Brand Row -->
+    <g transform="translate(25, 52)">
+      <rect x="0" y="0" width="150" height="32" rx="8" fill="url(#tealGrad)" />
+      <rect x="12" y="9" width="14" height="14" rx="3" fill="#5EEAD4" />
+      <text x="34" y="21" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="bold">MediCore EMR</text>
+      <circle cx="137" cy="16" r="3.5" fill="#34D399" />
+
+      <g transform="translate(165, 0)">
+        <rect x="0" y="0" width="145" height="32" rx="8" fill="#0A232E" stroke="#154759" stroke-width="1" />
+        <text x="14" y="20" fill="#5EEAD4" font-family="sans-serif" font-size="10" font-weight="600">SOAP &amp; ICD-10 EMR</text>
+        <circle cx="130" cy="16" r="3.5" fill="#14B8A6" />
+      </g>
+
+      <g transform="translate(320, 0)">
+        <rect x="0" y="0" width="150" height="32" rx="8" fill="#0A232E" stroke="#154759" stroke-width="1" />
+        <text x="14" y="20" fill="#7DD3FC" font-family="sans-serif" font-size="10" font-weight="600">REALTIME QUEUE</text>
+        <circle cx="135" cy="16" r="3.5" fill="#38BDF8" />
+      </g>
+
+      <g transform="translate(480, 0)">
+        <rect x="0" y="0" width="150" height="32" rx="8" fill="#0A232E" stroke="#154759" stroke-width="1" />
+        <text x="14" y="20" fill="#FDA4AF" font-family="sans-serif" font-size="10" font-weight="600">GRANULAR RBAC</text>
+        <circle cx="135" cy="16" r="3.5" fill="#F43F5E" />
+      </g>
+    </g>
+
+    <!-- Left Panel: Clinical SOAP & E-Prescription -->
+    <g transform="translate(25, 96)">
+      <rect x="0" y="0" width="370" height="268" rx="12" fill="#091D29" stroke="#143A4D" stroke-width="1.2" />
+
+      <g transform="translate(16, 16)">
+        <text x="0" y="12" fill="#E2E8F0" font-family="sans-serif" font-size="12" font-weight="bold">Electronic Medical Record (SOAP)</text>
+        <text x="0" y="27" fill="#64748B" font-family="monospace" font-size="10">MRN: RM-2026-0042 • Immutable Record</text>
+      </g>
+
+      <!-- Allergy Alert Banner -->
+      <g transform="translate(16, 52)">
+        <rect x="0" y="0" width="338" height="32" rx="6" fill="#2A0F18" stroke="#881337" stroke-width="1" />
+        <text x="14" y="20" fill="#FDA4AF" font-family="sans-serif" font-size="10.5" font-weight="bold">ALLERGY ALERT: Penicillin • Automated Pharmacy Check</text>
+      </g>
+
+      <!-- SOAP Cards -->
+      <g transform="translate(16, 94)">
+        <rect x="0" y="0" width="163" height="82" rx="8" fill="#0C2636" stroke="#16465E" />
+        <text x="12" y="20" fill="#5EEAD4" font-family="monospace" font-size="10" font-weight="bold">VITAL SIGNS</text>
+        <text x="12" y="40" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="bold">BP: 120/80 mmHg</text>
+        <text x="12" y="58" fill="#94A3B8" font-family="sans-serif" font-size="10">Temp: 36.6°C • HR: 76</text>
+
+        <rect x="175" y="0" width="163" height="82" rx="8" fill="#0C2636" stroke="#16465E" />
+        <text x="187" y="20" fill="#7DD3FC" font-family="monospace" font-size="10" font-weight="bold">ICD-10 DIAGNOSIS</text>
+        <text x="187" y="40" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="bold">J06.9 — Acute URI</text>
+        <text x="187" y="58" fill="#34D399" font-family="sans-serif" font-size="10">Locked + Addendum Ready</text>
+      </g>
+
+      <!-- E-Prescription & Billing Strip -->
+      <g transform="translate(16, 188)">
+        <rect x="0" y="0" width="338" height="64" rx="8" fill="#0A222E" stroke="#154759" stroke-width="1" />
+        <text x="14" y="22" fill="#2DD4BF" font-family="monospace" font-size="10">E-PRESCRIPTION &amp; ATOMIC STOCK</text>
+        <text x="14" y="42" fill="#E2E8F0" font-family="sans-serif" font-size="10.5">Dispensed by Pharmacy • Auto-Generated Invoice</text>
+        <circle cx="316" cy="32" r="10" fill="#10B981" />
+        <text x="312" y="36" fill="#FFFFFF" font-family="sans-serif" font-size="11" font-weight="bold">&#10003;</text>
+      </g>
+    </g>
+
+    <!-- Right Panel: Realtime Queue & RBAC -->
+    <g transform="translate(410, 96)">
+      <rect x="0" y="0" width="245" height="268" rx="12" fill="#091D29" stroke="#143A4D" stroke-width="1.2" />
+
+      <g transform="translate(16, 16)">
+        <text x="0" y="12" fill="#E2E8F0" font-family="sans-serif" font-size="12" font-weight="bold">Live Clinic Queue</text>
+        <text x="0" y="27" fill="#64748B" font-family="sans-serif" font-size="10">Supabase Realtime Broadcast</text>
+      </g>
+
+      <!-- Active Queue Ticket -->
+      <g transform="translate(16, 52)">
+        <rect x="0" y="0" width="213" height="58" rx="8" fill="url(#skyGrad)" />
+        <text x="14" y="22" fill="#BAE6FD" font-family="monospace" font-size="9.5">NOW CALLING • POLI UMUM</text>
+        <text x="14" y="45" fill="#FFFFFF" font-family="monospace" font-size="20" font-weight="bold">A-014</text>
+        <rect x="140" y="20" width="60" height="20" rx="10" fill="#0F172A" opacity="0.4" />
+        <text x="170" y="33" fill="#FFFFFF" font-family="monospace" font-size="9" text-anchor="middle">LIVE</text>
+      </g>
+
+      <!-- State Machine Workflow -->
+      <g transform="translate(16, 122)">
+        <rect x="0" y="0" width="213" height="30" rx="6" fill="#0C2636" stroke="#16465E" />
+        <circle cx="14" cy="15" r="4" fill="#38BDF8" />
+        <text x="26" y="19" fill="#E2E8F0" font-family="sans-serif" font-size="10">1. Reception &amp; Scheduling</text>
+
+        <rect x="0" y="36" width="213" height="30" rx="6" fill="#0C2636" stroke="#16465E" />
+        <circle cx="14" cy="51" r="4" fill="#14B8A6" />
+        <text x="26" y="55" fill="#E2E8F0" font-family="sans-serif" font-size="10">2. Doctor SOAP &amp; E-Rx</text>
+
+        <rect x="0" y="72" width="213" height="30" rx="6" fill="#0C2636" stroke="#16465E" />
+        <circle cx="14" cy="87" r="4" fill="#F59E0B" />
+        <text x="26" y="91" fill="#E2E8F0" font-family="sans-serif" font-size="10">3. Pharmacy &amp; Cashier</text>
+
+        <rect x="0" y="108" width="213" height="24" rx="6" fill="#071923" stroke="#133847" />
+        <text x="106" y="124" fill="#5EEAD4" font-family="monospace" font-size="9" text-anchor="middle">4-ROLE POSTGRESQL RLS</text>
+      </g>
+    </g>
+  </g>
+</svg>

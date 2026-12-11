@@ -141,6 +141,34 @@
     ]
   },
   {
+    "id": "project-medicore-emr",
+    "title": "MediCore EMR — Electronic Medical Record & Clinic Management System",
+    "slug": "medicore-emr-clinic-management",
+    "category": "Full Stack",
+    "badge": "Next.js 16 & Supabase",
+    "description": "End-to-end paperless clinic & Electronic Medical Record (EMR) platform featuring granular 4-role RBAC (Clinic Admin, Receptionist/Cashier, Doctor, Pharmacist) enforced via PostgreSQL RLS, atomic double-booking prevention, SOAP clinical notes with ICD-10 lookup, immutable finalized records with addendum support, allergy-checked e-prescriptions with atomic pharmacy stock deduction, real-time waiting room queue display, and automated invoice billing.",
+    "thumbnail": "/assets/images/projects/project-medicore-emr.svg",
+    "technologies": [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "Supabase",
+      "PostgreSQL",
+      "Supabase Realtime",
+      "Zod",
+      "Vercel"
+    ],
+    "liveUrl": "https://medical-emr-clinic.vercel.app",
+    "repoUrl": "https://github.com/najwamarufabyadhi/Medical-EMR-Clinic",
+    "featured": true,
+    "highlights": [
+      "Granular 4-Role RBAC & Medical Privacy: PostgreSQL Row-Level Security isolating clinical SOAP notes from non-medical staff, plus immutable finalized records with timestamped addendums",
+      "Clinical EMR & Pharmacy Integration: standardized SOAP notes with ICD-10 search, automated allergy alert banners, e-prescription routing, and atomic medicine stock deduction upon dispensing",
+      "Real-Time Queue & Front-Office Workflow: live waiting-room queue display powered by Supabase Realtime, atomic anti-double-booking scheduling, and automated consultation-to-pharmacy invoice generation"
+    ]
+  },
+  {
     "id": "project-01",
     "title": "Autism and Non-Autism Classification",
     "slug": "autism-classification-deep-learning",
