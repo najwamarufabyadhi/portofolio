@@ -147,7 +147,7 @@
     "category": "Full Stack",
     "badge": "Next.js 16 & Supabase",
     "description": "End-to-end paperless clinic & Electronic Medical Record (EMR) platform featuring granular 4-role RBAC (Clinic Admin, Receptionist/Cashier, Doctor, Pharmacist) enforced via PostgreSQL RLS, atomic double-booking prevention, SOAP clinical notes with ICD-10 lookup, immutable finalized records with addendum support, allergy-checked e-prescriptions with atomic pharmacy stock deduction, real-time waiting room queue display, and automated invoice billing.",
-    "thumbnail": "/assets/images/projects/project-medicore-emr.svg",
+    "thumbnail": "/assets/images/projects/project-medicore-emr.jpg",
     "technologies": [
       "Next.js 16",
       "React 19",
