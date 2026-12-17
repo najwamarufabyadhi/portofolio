@@ -44,11 +44,7 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({
   const categories = ["ALL", "FULL STACK", "AI & DATA"];
 
   const filteredProjects = useMemo(() => {
-    const isDefaultView = selectedCategory === "ALL" && searchQuery.trim() === "";
-  const displayedProjects =
-    isDefaultView && !showAll ? filteredProjects.slice(0, 6) : filteredProjects;
-
-  return (initialProjects as Project[]).filter((p) => {
+    return (initialProjects as Project[]).filter((p) => {
       const matchCat =
         selectedCategory === "ALL" ||
         (selectedCategory === "AI & DATA" &&
