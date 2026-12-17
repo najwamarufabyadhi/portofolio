@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import { Mail, Github, Linkedin, FileText, Check, Copy, MapPin, GraduationCap } from "lucide-react";
+import { track } from "@vercel/analytics";
 import profileData from "@/data/profile.json";
 
 export const ProfileSection: React.FC = () => {
@@ -10,6 +11,7 @@ export const ProfileSection: React.FC = () => {
 
   const handleCopyEmail = () => {
     navigator.clipboard.writeText(profileData.email);
+    track("copy_email");
     setCopied(true);
     setTimeout(() => setCopied(false), 2500);
   };
@@ -152,6 +154,7 @@ export const ProfileSection: React.FC = () => {
                 href={profileData.resumeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => track("open_resume", { source: "contact_section" })}
                 className="flex items-center gap-2 text-xs font-medium text-[#5C5C58] hover:text-[#141413] transition-colors"
               >
                 <FileText className="w-4 h-4 text-[#141413]" />

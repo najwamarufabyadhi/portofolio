@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Syne, Orbitron, JetBrains_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const inter = Inter({
@@ -80,6 +81,7 @@ export default function RootLayout({
         className={`${inter.variable} ${syne.variable} ${orbitron.variable} ${jetbrainsMono.variable} font-sans bg-[#F5F4F0] text-[#141413] antialiased selection:bg-[#141413] selection:text-white min-h-screen relative overflow-x-hidden`}
       >
         {children}
+        <Analytics />
       </body>
     </html>
   );

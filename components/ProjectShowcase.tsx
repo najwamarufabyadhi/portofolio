@@ -3,6 +3,7 @@
 import React, { useState, useMemo } from "react";
 import Image from "next/image";
 import { ArrowUpRight, ExternalLink, Github, Search } from "lucide-react";
+import { track } from "@vercel/analytics";
 import initialProjects from "@/data/projects.json";
 
 export interface Project {
@@ -117,7 +118,10 @@ export const ProjectShowcase: React.FC<ProjectShowcaseProps> = ({
             {filteredProjects.map((project) => (
               <div
                 key={project.id}
-                onClick={() => onSelectProject(project)}
+                onClick={() => {
+                  track("view_project", { title: project.title, category: project.category });
+                  onSelectProject(project);
+                }}
                 className="bento-card group rounded-xl overflow-hidden flex flex-col justify-between cursor-pointer"
               >
                 {/* Thumbnail Preview Frame */}

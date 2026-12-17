@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import { Github, FileText } from "lucide-react";
+import { track } from "@vercel/analytics";
 import { smoothScrollTo } from "./SmoothScroll";
 import profileData from "@/data/profile.json";
 
@@ -75,6 +76,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeSection }) => {
             href={profileData.resumeUrl}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => track("open_resume", { source: "navbar" })}
             className="flex items-center gap-1.5 text-xs font-medium text-[#5C5C58] hover:text-[#141413] transition-colors"
             title="Open Curriculum Vitae (PDF)"
           >
