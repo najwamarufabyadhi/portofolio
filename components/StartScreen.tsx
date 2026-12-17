@@ -2,6 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
+import { motion } from "framer-motion";
 import profileData from "@/data/profile.json";
 import { smoothScrollTo } from "./SmoothScroll";
 
@@ -75,7 +76,12 @@ export const StartScreen: React.FC<StartScreenProps> = ({
     <section id="start" className="w-full pt-10 sm:pt-14 pb-10 px-5 sm:px-8">
       <div className="max-w-5xl mx-auto">
         {/* Hero Split Layout */}
-        <div className="flex flex-col-reverse md:flex-row items-center md:items-start justify-between gap-8 md:gap-12">
+        <motion.div
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+          className="flex flex-col-reverse md:flex-row items-center md:items-start justify-between gap-8 md:gap-12"
+        >
           {/* Left Column: Greeting, Title, Tagline & CTAs */}
           <div className="flex-1 text-center md:text-left">
             <h1 className="text-3xl sm:text-4xl lg:text-[42px] font-bold tracking-tight text-[#141413] leading-[1.15]">
@@ -129,10 +135,37 @@ export const StartScreen: React.FC<StartScreenProps> = ({
               <span>{profileData.badge}</span>
             </div>
           </div>
-        </div>
+        </motion.div>
+
+        {/* Quick Impact Metrics Strip */}
+        <motion.div
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.35, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
+          className="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3"
+        >
+          {[
+            { value: "6", label: "Live Production Apps" },
+            { value: "93%", label: "Max DL Model Accuracy" },
+            { value: "100k+", label: "Data Records Processed" },
+            { value: "3.55", label: "Informatics GPA (4.00)" },
+          ].map((metric) => (
+            <div
+              key={metric.label}
+              className="px-4 py-3 rounded-xl bg-white border border-[#E5E4DF] flex flex-col"
+            >
+              <span className="text-lg sm:text-xl font-bold tracking-tight text-[#141413]">
+                {metric.value}
+              </span>
+              <span className="text-[11px] text-[#5C5C58] mt-0.5">
+                {metric.label}
+              </span>
+            </div>
+          ))}
+        </motion.div>
 
         {/* Tech Stack Strip */}
-        <div className="mt-12 pt-8 border-t border-[#E5E4DF]">
+        <div className="mt-8 pt-8 border-t border-[#E5E4DF]">
           <h2 className="text-sm font-semibold text-[#141413] mb-3.5">
             Tech stack
           </h2>
